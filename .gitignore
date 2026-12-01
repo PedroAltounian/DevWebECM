@@ -1,0 +1,5 @@
+# Dependências instaladas pelo npm (recriadas com `npm install`)
+node_modules/
+
+# Front-end do TP Express: clonado de outro repositório, que tem o próprio git
+frontend/
